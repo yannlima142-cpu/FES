@@ -74,7 +74,7 @@ V = 12
 resistencies = [100, 220, 470, 1000]
 for R in resistencies:
     I = V / R  # Llei d'Ohm
-    print(f"Resistència de {R} ohms: {I:.4f} A")
+    print(f"Resistència de {R} ohms: {I:.4f} A")  
 
 # Exercici 8: Mostres que superen el llindar de soroll
 # Un receptor ha mesurat aquests nivells de soroll (en dBm):
